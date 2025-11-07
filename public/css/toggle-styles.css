@@ -1,0 +1,167 @@
+/**
+ * Public styles for the Custom Toggle Panels Pro plugin.
+ */
+
+/* Container */
+.custom-toggle-container {
+    width: 100%;
+}
+
+/* Toggle Item */
+.custom-toggle-item {
+    border-bottom: 1px solid #fff;
+    padding: 28px 0;
+}
+
+.custom-toggle-item:last-child {
+    border-bottom: none;
+}
+
+/* Toggle Header */
+.custom-toggle-header {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    padding: 6px 0;
+}
+
+.custom-toggle-header:hover {
+    /* Removed background color and scale effects */
+}
+
+/* Service Number */
+/* Keep in markup for compatibility, but visually hidden for the new design */
+.custom-toggle-header .service-number {
+    display: none;
+    /* visually hidden in this design */
+    font-size: max(16px, 1.1vw) !important;
+}
+
+/* Service Title */
+.custom-toggle-header .service-title {
+    flex: 1;
+    margin: 0;
+    padding: 0;
+    transition: color 0.2s ease;
+    font-size: max(16px, 1.1vw) !important;
+}
+
+/* Toggle Icon */
+/* CSS-drawn plus/minus icon */
+.custom-toggle-header .toggle-icon {
+    margin-left: 16px;
+    width: 22px;
+    height: 22px;
+    position: relative;
+    display: inline-block;
+}
+
+.custom-toggle-header .toggle-icon::before,
+.custom-toggle-header .toggle-icon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 2px;
+    background: currentColor;
+    transform: translateY(-50%);
+    transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.custom-toggle-header .toggle-icon::after {
+    transform: translateY(-50%) rotate(90deg);
+}
+
+/* When open, hide the vertical bar to form a minus */
+.custom-toggle-item.open .toggle-icon::after {
+    opacity: 0;
+    transform: translateY(-50%) rotate(90deg) scaleX(0.2);
+}
+
+/* Toggle Content */
+.custom-toggle-content {
+    padding: 14px 0 0 0;
+    /* Aligns with service title */
+    overflow: hidden;
+    height: 0;
+    opacity: 1;
+}
+
+.custom-toggle-content.active {
+    height: auto;
+}
+
+.custom-toggle-content p:first-child {
+    margin-top: 0;
+}
+
+.custom-toggle-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Enhanced content styling for animations */
+.custom-toggle-content p,
+.custom-toggle-content h1,
+.custom-toggle-content h2,
+.custom-toggle-content h3,
+.custom-toggle-content h4,
+.custom-toggle-content h5,
+.custom-toggle-content h6,
+.custom-toggle-content ul,
+.custom-toggle-content ol,
+.custom-toggle-content div {
+    transform: translateY(0);
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+
+/* Active panel styling */
+.custom-toggle-item.panel-opening .custom-toggle-header {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+/* Smooth transitions for all interactive elements */
+.custom-toggle-item * {
+    will-change: transform, opacity;
+}
+
+/* Improved hover states */
+/* Removed scale effect on service number */
+
+/* Focus states for accessibility */
+.custom-toggle-header:focus {
+    outline: 2px solid rgba(0, 123, 255, 0.5);
+    outline-offset: 2px;
+}
+
+.custom-toggle-header:focus .toggle-icon {
+    transform: scale(1.15);
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+    .custom-toggle-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .custom-toggle-header .service-number {
+        flex: none;
+    }
+
+    .custom-toggle-header .service-title {}
+
+    .custom-toggle-header .toggle-icon {
+        position: absolute;
+        top: 6px;
+        right: 0;
+    }
+
+    .custom-toggle-content {
+        padding-left: 0;
+    }
+}

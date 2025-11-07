@@ -1,0 +1,337 @@
+/**
+ * RankMath Integration Admin Styles
+ *
+ * @package CustomTogglePanelsPro
+ * @since 1.0.0
+ */
+
+/* ===================================
+   Settings Page Styles
+   =================================== */
+
+.custom-toggle-rankmath-settings {
+    max-width: 1200px;
+}
+
+.custom-toggle-settings-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.custom-toggle-settings-card h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 18px;
+}
+
+.custom-toggle-info-box {
+    background: #f6f7f7;
+    border-left: 4px solid #0073aa;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 2px;
+}
+
+.custom-toggle-info-box h3 {
+    margin-top: 0;
+    font-size: 16px;
+}
+
+.custom-toggle-info-box ul {
+    margin-left: 20px;
+}
+
+.custom-toggle-info-box li {
+    margin-bottom: 8px;
+}
+
+/* ===================================
+   Schema Status Badges
+   =================================== */
+
+.schema-status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.schema-status-badge .dashicons {
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+    vertical-align: middle;
+    margin-right: 4px;
+    margin-top: -2px;
+}
+
+.schema-status-badge.status-success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.schema-status-badge.status-warning {
+    background: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+.schema-status-badge.status-inactive {
+    background: #e2e4e7;
+    color: #555d66;
+    border: 1px solid #d5d9dd;
+}
+
+/* ===================================
+   Table Styles
+   =================================== */
+
+.wp-list-table .column-title {
+    width: 30%;
+}
+
+.wp-list-table .column-status {
+    width: 10%;
+}
+
+.wp-list-table .column-schema {
+    width: 15%;
+}
+
+.wp-list-table .column-sync {
+    width: 20%;
+}
+
+.wp-list-table .column-actions {
+    width: 25%;
+}
+
+.wp-list-table .column-actions .button {
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+/* ===================================
+   Button Styles
+   =================================== */
+
+.button.button-small {
+    height: 26px;
+    line-height: 24px;
+    padding: 0 10px;
+    font-size: 12px;
+}
+
+.button.button-link-delete {
+    color: #b32d2e !important;
+    text-decoration: none;
+    padding-left: 0;
+}
+
+.button.button-link-delete:hover {
+    color: #dc3232 !important;
+}
+
+.button .dashicons {
+    line-height: inherit;
+}
+
+/* ===================================
+   Meta Box Styles
+   =================================== */
+
+.custom-toggle-schema-meta-box {
+    font-size: 13px;
+}
+
+.custom-toggle-schema-meta-box .schema-status {
+    padding: 12px;
+    background: #f6f7f7;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: 1px solid #dcdcde;
+}
+
+.custom-toggle-schema-meta-box .schema-status p {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.custom-toggle-schema-meta-box .schema-status p:first-child {
+    margin-top: 0;
+}
+
+.custom-toggle-schema-meta-box .schema-status p:last-child {
+    margin-bottom: 0;
+}
+
+.custom-toggle-schema-meta-box .dashicons {
+    vertical-align: middle;
+    margin-top: -2px;
+}
+
+.custom-toggle-schema-meta-box .button {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+}
+
+.custom-toggle-schema-meta-box .button .dashicons {
+    margin-left: 4px;
+}
+
+.custom-toggle-schema-meta-box hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #dcdcde;
+}
+
+.custom-toggle-schema-meta-box .description {
+    font-style: italic;
+    color: #646970;
+    line-height: 1.5;
+}
+
+/* ===================================
+   Loading States
+   =================================== */
+
+.button:disabled,
+.button[disabled] {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.button.loading::after {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-left: 8px;
+    border: 2px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: button-spinner 0.6s linear infinite;
+    vertical-align: middle;
+}
+
+@keyframes button-spinner {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ===================================
+   Admin Notices
+   =================================== */
+
+.custom-toggle-admin-notice {
+    margin-top: 20px;
+    position: relative;
+}
+
+.custom-toggle-admin-notice.is-dismissible {
+    padding-right: 38px;
+}
+
+.custom-toggle-admin-notice .notice-dismiss {
+    padding: 9px;
+    text-decoration: none;
+}
+
+.custom-toggle-admin-notice .notice-dismiss:before {
+    content: "\f153";
+    font: normal 16px/20px dashicons;
+    speak: never;
+    display: block;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    line-height: 20px;
+    color: #787c82;
+}
+
+.custom-toggle-admin-notice .notice-dismiss:hover:before,
+.custom-toggle-admin-notice .notice-dismiss:active:before,
+.custom-toggle-admin-notice .notice-dismiss:focus:before {
+    color: #d63638;
+}
+
+/* ===================================
+   Responsive Styles
+   =================================== */
+
+@media screen and (max-width: 782px) {
+    .wp-list-table .column-title,
+    .wp-list-table .column-status,
+    .wp-list-table .column-schema,
+    .wp-list-table .column-sync,
+    .wp-list-table .column-actions {
+        width: auto;
+    }
+
+    .wp-list-table td.column-actions {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .wp-list-table .column-actions .button {
+        display: inline-block;
+        margin-bottom: 8px;
+    }
+
+    .custom-toggle-settings-card {
+        padding: 15px;
+    }
+
+    .custom-toggle-info-box {
+        padding: 15px;
+    }
+}
+
+/* ===================================
+   Dark Mode Support
+   =================================== */
+
+@media (prefers-color-scheme: dark) {
+    .custom-toggle-settings-card {
+        background: #1e1e1e;
+        border-color: #3c3c3c;
+    }
+
+    .custom-toggle-info-box {
+        background: #2c2c2c;
+        border-left-color: #3582c4;
+    }
+
+    .schema-status-badge.status-inactive {
+        background: #3c3c3c;
+        color: #d0d0d0;
+        border-color: #4c4c4c;
+    }
+
+    .custom-toggle-schema-meta-box .schema-status {
+        background: #2c2c2c;
+        border-color: #3c3c3c;
+    }
+}
+
+/* ===================================
+   Print Styles
+   =================================== */
+
+@media print {
+    .custom-toggle-schema-meta-box .button,
+    .wp-list-table .column-actions {
+        display: none;
+    }
+}
